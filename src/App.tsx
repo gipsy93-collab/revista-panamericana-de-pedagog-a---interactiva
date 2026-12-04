@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { Analytics } from '@vercel/analytics/react';
 
 // Components cargados eager
 import { Navbar } from './components/Navbar';
@@ -497,6 +498,7 @@ export default function App() {
 
 
       <ChatBot activeSubPage={activeSubPage} />
+      <Analytics />
     </div>
   );
 }

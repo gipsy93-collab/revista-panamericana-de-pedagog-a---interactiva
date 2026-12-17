@@ -29,7 +29,8 @@ export default function ArticulosInteractivos({ onOpenArticle }: { onOpenArticle
       .then(data => {
         console.log("[ArticulosInteractivos] Loaded articles:", data.length, data);
         if (data && Array.isArray(data)) {
-          setArticles(data);
+          const sorted = [...data].sort((a, b) => Number(b.id) - Number(a.id));
+          setArticles(sorted);
         }
       })
       .catch(err => console.error("Error loading articles:", err));
@@ -38,14 +39,30 @@ export default function ArticulosInteractivos({ onOpenArticle }: { onOpenArticle
   // Protección contra traducciones faltantes
   if (!t || !t.articulos) return <div className="p-20 text-center font-mono uppercase bg-[#fccb06]">Cargando Biblioteca...</div>;
 
+  const normalizeText = (value: string) =>
+    value
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .trim();
+
+  const normalizedQuery = normalizeText(searchQuery);
+
   const filteredArticles = (articles || []).filter(article => {
     if (!article) return false;
-    const title = article.title || '';
-    const author = article.author || '';
-    const tag = article.tag || '';
-    return title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-           author.toLowerCase().includes(searchQuery.toLowerCase()) ||
-           tag.toLowerCase().includes(searchQuery.toLowerCase());
+    if (!normalizedQuery) return true;
+    const haystack = normalizeText([
+      article.id || '',
+      article.title || '',
+      article.subtitle || '',
+      article.author || '',
+      article.tag || '',
+      article.doi || '',
+      article.volume || '',
+      article.abstract || '',
+      Array.isArray(article.keywords) ? article.keywords.join(' ') : '',
+    ].join(' '));
+    return haystack.includes(normalizedQuery);
   });
 
   const displayArticles = filteredArticles.length > 0 && searchQuery === '' 
@@ -103,7 +120,7 @@ export default function ArticulosInteractivos({ onOpenArticle }: { onOpenArticle
 
         {/* Filtros rápidos (Chips) */}
         <div className="flex gap-4 overflow-x-auto pb-4 mb-8 no-scrollbar px-6 md:px-12" style={{ scrollbarWidth: 'none' }}>
-          {['TODOS', 'IA', 'SALUD', 'TEA', 'CIBERACOSO', 'ESCRITURA', 'INCLUSIÓN'].map(cat => (
+          {['TODOS', 'LECTURA', 'IA', 'SALUD', 'TEA', 'CIBERACOSO', 'ESCRITURA', 'INCLUSIÓN'].map(cat => (
             <button 
               key={cat}
               onClick={() => setSearchQuery(cat === 'TODOS' ? '' : cat)}

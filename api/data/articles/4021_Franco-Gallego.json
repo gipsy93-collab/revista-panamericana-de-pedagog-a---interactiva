@@ -1,0 +1,377 @@
+{
+  "article_id": "4021_Franco-Gallego",
+  "pana_flow": {
+    "welcome_message": "¡Hola, mente curiosa! ✨ ¿Sabías que en Colombia más de la mitad de los estudiantes de secundaria (51 %) se situó por debajo del umbral básico de lectura en PISA 2022 y que el puntaje cayó de 412 (2018) a 399 (2025)? 📉\n\nEste artículo de la Revista Panamericana de Pedagogía (N° 43, 2027) presenta y valida mediante el método Delphi la metodología activa Aula Prisma-Viva, que transforma el salón de clases en un laboratorio de cinco estaciones prismáticas.\n\n¿Te animas a descubrir cómo funciona, por qué obtuvo un IVC de 0.91 y qué fricción clave detectaron los doctores expertos? 🔬🚀",
+    "nodes": [
+      {
+        "id": "intro",
+        "title": "El diagnóstico: leer no es solo decodificar",
+        "text": "Los datos de la OCDE encienden las alarmas en Colombia: el puntaje promedio en lectura pasó de 412 puntos en 2018 a 409 en 2022 y a 399 en 2025. Aunque la variación entre 2022 y 2025 no fue estadísticamente significativa, 2025 quedó por debajo de 2018 y en PISA 2022 el 51 % de los estudiantes estuvo por debajo del nivel 2 (umbral básico). 📊\n\nDesde la neurocognición (Dehaene et al., 2015; Perdue et al., 2022), leer coordina redes visuales, fonológicas, lingüísticas y semánticas y activa la neuroplasticidad solo con práctica sostenida. Por eso, la lectura crítica trasciende el Modelo Simple de Lectura (decodificación × comprensión lingüística) y se despliega en tres niveles complementarios: literal, inferencial y crítico. 🧠",
+        "options": [
+          {
+            "label": "¿Cómo funciona Aula Prisma-Viva?",
+            "target_node": "metodologia_prisma"
+          },
+          {
+            "label": "Ir directo a los datos de la validación Delphi",
+            "target_node": "resultados_delphi"
+          }
+        ]
+      },
+      {
+        "id": "metodologia_prisma",
+        "title": "Aula Prisma-Viva: 5 fases y 5 estaciones prismáticas",
+        "text": "Aula Prisma-Viva es una metodología activa y situada que convierte el aula en un laboratorio de reflexión y creación en 5 fases secuenciales (Figura 2):\n\n1. Activación del prisma: selección del texto, preguntas detonadoras, presentación del organizador y equipos.\n2. Lectura creativa: subrayados, iconos, anotaciones y primeras interpretaciones.\n3. Estaciones prismáticas: el aula se divide en 5 estaciones —Ética, Ideológica, Estética, Epistemológica y Experiencial— por las que los grupos rotan cada 5 minutos con lluvias de ideas.\n4. Bitácora y síntesis del prisma: cada estudiante arma su propio Prisma Conceptual.\n5. Cierre colectivo y metacognición: socialización, evaluación y reconstrucción grupal (elegir el mejor, alimentar uno o crear uno desde cero). 🔄",
+        "options": [
+          {
+            "label": "¿Cómo es el organizador Prisma Conceptual?",
+            "target_node": "prisma_conceptual"
+          },
+          {
+            "label": "¿Quiénes y cómo validaron la metodología?",
+            "target_node": "diseno_delphi"
+          }
+        ]
+      },
+      {
+        "id": "prisma_conceptual",
+        "title": "El Prisma Conceptual como organizador gráfico",
+        "text": "Diseñado por Franco-Gallego (2024a, 2024b), el Prisma Conceptual condensa los tres niveles de lectura crítica en una sola arquitectura geométrica (Figura 1):\n\n▫️ Cuadro superior → Título del texto (Nivel Literal).\n🔺 Triángulo central → Tema general (Nivel Inferencial).\n▭ Rectángulos laterales (3 en el esquema base, 5 en Aula Prisma-Viva —uno por estación—), divididos cada uno en 3 cuadrículas:\n  • Microestructura: idea secundaria relevante extraída (Literal).\n  • Funcionalidad: por qué es fundamental para el tema y el texto (Inferencial).\n  • Crítica: postura argumentativa o interacción con otros textos y escenarios (Crítico).\n\nEn aplicaciones previas ya había favorecido el rendimiento académico y la autoconfianza estudiantil. 🎯",
+        "options": [
+          {
+            "label": "¿Cómo fue la validación Delphi?",
+            "target_node": "diseno_delphi"
+          },
+          {
+            "label": "Ver resultados y tablas Delphi",
+            "target_node": "resultados_delphi"
+          }
+        ]
+      },
+      {
+        "id": "diseno_delphi",
+        "title": "Enfoque mixto y panel de 15 jueces (Tabla 1 y Tabla 2)",
+        "text": "El estudio aplicó un enfoque mixto con el método Delphi (5 etapas según Munaretto et al., 2013) y un panel de 15 jueces seleccionados por convergencia de formación y trayectoria:\n\n🎓 6 Expertos (E1–E6): todos con Doctorado en Educación o Ciencias Pedagógicas.\n👩‍🏫 9 Pares académicos (P1–P9): Magísteres, Especialistas (Didáctica, Tecnología Educativa) y Licenciados (Lengua Castellana, Literatura, Diseño Industrial).\n\nEvaluaron 5 ítems en escala Likert (1 a 5) más observaciones abiertas en 4 macrocriterios: Claridad (Ítem 1), Pertinencia (Ítem 2 y Estaciones prismáticas en Ítem 3), Coherencia (Ítem 4) y Dificultad de implementación (Ítem 5). 📋",
+        "options": [
+          {
+            "label": "Ver resultados cuantitativos e IVC = 0.91",
+            "target_node": "resultados_delphi"
+          },
+          {
+            "label": "Ir a las tensiones y fricciones del estudio",
+            "target_node": "fricciones_menu"
+          }
+        ]
+      },
+      {
+        "id": "resultados_delphi",
+        "title": "Resultados: IVC = 0.91 (68/75) en una sola ronda",
+        "text": "¡Números sobre la mesa! De 75 respuestas totales (15 jueces × 5 ítems), 68 fueron valoraciones positivas (4 o 5), arrojando un Índice de Validez de Contenido (IVC) general de 0.91 —muy superior al 0.80 requerido—, por lo que una sola ronda fue suficiente. 📈\n\nContraste clave entre paneles (Tablas 3, 4 y 5):\n• Estaciones prismáticas → Lideró en Expertos: M = 4.83 (DE = 0.41), 100 % acuerdo vs. Pares M = 4.22 (88.9 %).\n• Coherencia → Lideró en Pares: M = 4.78 (DE = 0.44), 100 % acuerdo vs. Expertos M = 4.50 (DE = 1.22; 83.3 %).\n• Dificultad de implementación → Alta viabilidad sin recursos excesivos: Expertos M = 4.67 (83.3 %), Pares M = 4.56 (88.9 %).\n• Pertinencia → Expertos M = 4.33 (83.3 %), Pares M = 4.56 (100 %).\n• Claridad → ¡Aquí saltó la fricción! Expertos M = 3.83 (DE = 1.17; 66.7 %) vs. Pares M = 4.44 (100 %).",
+        "options": [
+          {
+            "label": "Explorar las 2 grandes fricciones del artículo",
+            "target_node": "fricciones_menu"
+          },
+          {
+            "label": "Ver conclusiones y hoja de ruta",
+            "target_node": "proyeccion"
+          }
+        ]
+      },
+      {
+        "id": "fricciones_menu",
+        "title": "Fricciones críticas del estudio",
+        "text": "Todo estudio honesto revela tensiones que impulsan mejoras reales. En el artículo 4021 emergen dos puntos críticos decisivos. ¿Cuál quieres analizar primero? 🔍",
+        "options": [
+          {
+            "label": "1. Consenso parcial en Claridad (66.7 % expertos)",
+            "target_node": "friccion_claridad"
+          },
+          {
+            "label": "2. Validez de contenido vs. Validez práctica",
+            "target_node": "friccion_validez"
+          },
+          {
+            "label": "Ir a la hoja de ruta y conclusiones",
+            "target_node": "proyeccion"
+          }
+        ]
+      },
+      {
+        "id": "friccion_claridad",
+        "title": "Fricción 1: ¿Por qué Claridad tuvo consenso parcial (66.7 %)?",
+        "text": "Mientras el 100 % de los pares académicos consideró clara la metodología (M = 4.44, DE = 0.53), los doctores expertos fueron más exigentes: solo 66.7 % alcanzó acuerdo (< 70 %), con M = 3.83 y alta dispersión (DE = 1.17). ⚠️\n\n¿Significa que la metodología falló? No. El análisis cualitativo en la Discusión (pág. 13) reveló que el instrumento sistematizado requería reincorporar ejemplos, definiciones y descripciones operativas ya presentes en la versión inicial para facilitar su aplicación rigurosa en otros escenarios escolares (Luna-López et al., 2024).",
+        "options": [
+          {
+            "label": "Ver Fricción 2: Contenido vs. Práctica",
+            "target_node": "friccion_validez"
+          },
+          {
+            "label": "Ver hoja de ruta futura",
+            "target_node": "proyeccion"
+          }
+        ]
+      },
+      {
+        "id": "friccion_validez",
+        "title": "Fricción 2: Validez de contenido ≠ Validez de aplicación",
+        "text": "Los autores declaran con transparencia su limitación central (pág. 14): validar Aula Prisma-Viva por juicio de expertos demuestra VALIDEZ DE CONTENIDO (coherencia teórica, pertinencia y viabilidad percibida), pero aún NO demuestra VALIDEZ DE APLICACIÓN PRÁCTICA en aulas reales. 🧭\n\nEs un error frecuente asumir que un IVC = 0.91 ya prueba mejoras de aprendizaje en estudiantes. El siguiente paso obligado es comprobar empíricamente su impacto con jóvenes de secundaria.",
+        "options": [
+          {
+            "label": "¿Cuál es la hoja de ruta que proponen?",
+            "target_node": "proyeccion"
+          },
+          {
+            "label": "Ponme a prueba con el reto crítico 🎯",
+            "target_node": "quiz_node_1"
+          }
+        ]
+      },
+      {
+        "id": "proyeccion",
+        "title": "Conclusiones y hoja de ruta investigativa (Págs. 14–15)",
+        "text": "Para transitar de la validación teórica a la práctica educativa, Franco-Gallego et al. (2027) proponen cuatro pasos concretos:\n\n1. Dar voz a los estudiantes de secundaria para retroalimentar la metodología.\n2. Implementar diseños cuasiexperimentales o de métodos mixtos con mediciones antes y después (pretest/postest).\n3. Validar instrumentos de evaluación en cuatro dimensiones: literal, inferencial, pragmática o funcional y crítico-intertextual.\n4. Triangular con rúbricas de desempeño, registros de observación y reflexión metacognitiva.\n\nDOI: https://doi.org/10.21555/rpp.4021 (Revista Panamericana de Pedagogía, N° 43, 2027). 📚",
+        "options": [
+          {
+            "label": "Aceptar el reto de 3 preguntas críticas 🧠",
+            "target_node": "quiz_node_1"
+          },
+          {
+            "label": "Volver al diagnóstico inicial",
+            "target_node": "intro"
+          }
+        ]
+      },
+      {
+        "id": "quiz_node_1",
+        "title": "Reto 1/3 · Aplicación del Prisma Conceptual",
+        "text": "En clase de secundaria, una estudiante escribe sobre una idea secundaria del texto: «Esta idea sostiene la tesis principal porque explica cómo la brecha rural condiciona el acceso a libros». ¿En qué cuadrícula del Prisma Conceptual corresponde ubicarla?",
+        "options": [
+          {
+            "label": "A) Microestructura (nivel literal)",
+            "target_node": "quiz_fb_1_0"
+          },
+          {
+            "label": "B) Funcionalidad (propósito en el texto)",
+            "target_node": "quiz_fb_1_1"
+          },
+          {
+            "label": "C) Crítica (postura e intertextualidad)",
+            "target_node": "quiz_fb_1_2"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_1_0",
+        "title": "Diagnóstico · Casi, revisa la función",
+        "text": "La Microestructura extrae la idea secundaria explícita (nivel literal), pero aquí la estudiante explica POR QUÉ esa idea es fundamental para sostener la tesis del texto. Esa explicación del papel textual corresponde a la cuadrícula de Funcionalidad. 💡",
+        "options": [
+          {
+            "label": "Reintentar Reto 1",
+            "target_node": "quiz_node_1"
+          },
+          {
+            "label": "Avanzar al Reto 2/3",
+            "target_node": "quiz_node_2"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_1_1",
+        "title": "¡Exacto! Dominio del Prisma Conceptual ✅",
+        "text": "¡Brillante! La cuadrícula de Funcionalidad es el puente cognitivo entre extraer la Microestructura (literal) y construir la Crítica (postura propia o diálogo con otros textos): obliga a explicar el propósito de esa idea dentro del texto.",
+        "options": [
+          {
+            "label": "Avanzar al Reto 2/3 🚀",
+            "target_node": "quiz_node_2"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_1_2",
+        "title": "Diagnóstico · Salto prematuro a Crítica",
+        "text": "Aún no emite su propia postura valorativa ni contrasta con otros escenarios o textos: está explicando la función interna que cumple la idea para la tesis del autor. Eso corresponde a Funcionalidad. 💡",
+        "options": [
+          {
+            "label": "Reintentar Reto 1",
+            "target_node": "quiz_node_1"
+          },
+          {
+            "label": "Avanzar al Reto 2/3",
+            "target_node": "quiz_node_2"
+          }
+        ]
+      },
+      {
+        "id": "quiz_node_2",
+        "title": "Reto 2/3 · Lectura crítica de la Tabla 5 (Delphi)",
+        "text": "En la validación Delphi (IVC = 0.91), el criterio Claridad tuvo 66.7 % de acuerdo en expertos (< 70 %, M = 3.83, DE = 1.17) frente a 100 % en pares académicos. ¿Qué acción metodológica se deriva rigurosamente de este hallazgo?",
+        "options": [
+          {
+            "label": "A) Descartar Aula Prisma-Viva por falta de consenso total",
+            "target_node": "quiz_fb_2_0"
+          },
+          {
+            "label": "B) Ignorar a los expertos porque los 9 pares son mayoría",
+            "target_node": "quiz_fb_2_1"
+          },
+          {
+            "label": "C) Incorporar ejemplos, definiciones y descripciones al instrumento",
+            "target_node": "quiz_fb_2_2"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_2_0",
+        "title": "Diagnóstico · Sobrerreacción metodológica",
+        "text": "Con un IVC global de 0.91 (> 0.80) y consenso pleno en 4 de 5 criterios, no se descarta la metodología; la exigencia en Claridad orienta un ajuste focalizado en la sistematización documental (pág. 13). 🔍",
+        "options": [
+          {
+            "label": "Reintentar Reto 2",
+            "target_node": "quiz_node_2"
+          },
+          {
+            "label": "Avanzar al Reto 3/3",
+            "target_node": "quiz_node_3"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_2_1",
+        "title": "Diagnóstico · Sesgo mayoritario",
+        "text": "En el método Delphi nunca se descarta la mirada técnica de los expertos por votación simple: su mayor exigencia detectó vacíos descriptivos clave para transferir la metodología a otros escenarios (Luna-López et al., 2024). 🔍",
+        "options": [
+          {
+            "label": "Reintentar Reto 2",
+            "target_node": "quiz_node_2"
+          },
+          {
+            "label": "Avanzar al Reto 3/3",
+            "target_node": "quiz_node_3"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_2_2",
+        "title": "¡Correcto! Lectura rigurosa del Delphi ✅",
+        "text": "¡Excelente análisis! Los autores destacan que los expertos adoptaron una postura más exigente y que incorporar ejemplos, definiciones y descripciones complementarias refuerza la comprensibilidad y aplicabilidad docente.",
+        "options": [
+          {
+            "label": "Ir al Reto final 3/3 🏆",
+            "target_node": "quiz_node_3"
+          }
+        ]
+      },
+      {
+        "id": "quiz_node_3",
+        "title": "Reto 3/3 · Frontera epistemológica",
+        "text": "Un directivo afirma: «Como Aula Prisma-Viva obtuvo IVC = 0.91, ya está probado empíricamente que sube la comprensión lectora en secundaria». ¿Qué precisión plantea la sección de Limitación (pág. 14)?",
+        "options": [
+          {
+            "label": "A) Que un IVC > 0.90 equivale a eficacia probada en aula",
+            "target_node": "quiz_fb_3_0"
+          },
+          {
+            "label": "B) Que el Delphi valida contenido, pero falta validar aplicación práctica con estudiantes",
+            "target_node": "quiz_fb_3_1"
+          },
+          {
+            "label": "C) Que solo hace falta repetir el cuestionario con escala de 7 puntos",
+            "target_node": "quiz_fb_3_2"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_3_0",
+        "title": "Diagnóstico · Confusión entre tipos de validez",
+        "text": "Un IVC alto por juicio de jueces respalda la validez de contenido (solidez teórica y viabilidad percibida), pero no sustituye la comprobación empírica con estudiantes reales en aula (diseños cuasiexperimentales o mixtos). 🎯",
+        "options": [
+          {
+            "label": "Reintentar Reto 3",
+            "target_node": "quiz_node_3"
+          },
+          {
+            "label": "Ir al cierre",
+            "target_node": "conclusion"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_3_1",
+        "title": "¡Impecable rigor científico! 🏆",
+        "text": "¡Exactamente! El estudio establece validez de contenido, y su ruta futura es contrastarla con la validez práctica mediante diseños cuasiexperimentales/mixtos (pretest/postest) y evaluación en 4 dimensiones: literal, inferencial, pragmática/funcional y crítico-intertextual.",
+        "options": [
+          {
+            "label": "Ver cierre del recorrido ✨",
+            "target_node": "conclusion"
+          }
+        ]
+      },
+      {
+        "id": "quiz_fb_3_2",
+        "title": "Diagnóstico · Foco equivocado",
+        "text": "El límite no está en la escala Likert de 5 puntos, sino en el tipo de validación: aún no se ha aplicado ni evaluado empíricamente la metodología con estudiantes de secundaria en aula real. 🎯",
+        "options": [
+          {
+            "label": "Reintentar Reto 3",
+            "target_node": "quiz_node_3"
+          },
+          {
+            "label": "Ir al cierre",
+            "target_node": "conclusion"
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "title": "Cierre metacognitivo · Aula Prisma-Viva",
+        "text": "¡Has completado el recorrido interactivo del Artículo 4021! 🎉\n\nTe llevas tres ideas clave:\n1. La lectura crítica activa la neuroplasticidad y articula niveles literal, inferencial y crítico con proyección social.\n2. Aula Prisma-Viva combina 5 fases, 5 estaciones prismáticas (rotación cada 5 min) y el Prisma Conceptual con un IVC general = 0.91 (68/75).\n3. La honestidad científica exige mejorar la Claridad documental (66.7 % en expertos) y avanzar hacia la validación empírica en aulas reales.\n\nCita APA 7: Franco-Gallego, D. V., Agudelo-Velásquez, O. L., Sánchez-Masiá, M., & Mañas-Navarrete, I. (2027). Revista Panamericana de Pedagogía, 43, e4021. https://doi.org/10.21555/rpp.4021",
+        "options": [
+          {
+            "label": "Explorar de nuevo desde el inicio 🔄",
+            "target_node": "intro"
+          },
+          {
+            "label": "Repetir los 3 retos críticos 🧠",
+            "target_node": "quiz_node_1"
+          }
+        ]
+      }
+    ]
+  },
+  "quizzes": [
+    {
+      "question": "En el Prisma Conceptual, ¿qué cuadrícula corresponde a explicar por qué una idea secundaria es fundamental para el desarrollo del tema y el texto?",
+      "options": [
+        "Microestructura (nivel literal)",
+        "Funcionalidad (propósito e importancia textual)",
+        "Crítica (postura propia e intertextualidad)"
+      ],
+      "correct_answer_index": 1,
+      "feedback_correct": "¡Exacto! Funcionalidad conecta la extracción literal (Microestructura) con la argumentación crítica posterior (Crítica).",
+      "feedback_incorrect": "Revisa las tres cuadrículas de cada rectángulo lateral: Microestructura extrae la idea secundaria; Funcionalidad explica su papel en el texto; Crítica formula postura propia o diálogo intertextual."
+    },
+    {
+      "question": "¿Por qué el criterio Claridad registró un consenso parcial (66.7 %) en los jueces expertos frente al 100 % en pares académicos?",
+      "options": [
+        "Porque los expertos rechazaron el uso de estaciones prismáticas en secundaria.",
+        "Porque los expertos adoptaron una postura más exigente y señalaron la necesidad de incorporar ejemplos, definiciones y descripciones complementarias en el instrumento.",
+        "Porque la metodología requiere equipamiento tecnológico costoso."
+      ],
+      "correct_answer_index": 1,
+      "feedback_correct": "¡Riguroso! Con M = 3.83 y DE = 1.17 en expertos, el hallazgo cualitativo apuntó a enriquecer el instrumento con ejemplos, definiciones y descripciones para asegurar su transferencia a otros escenarios.",
+      "feedback_incorrect": "Recuerda que Estaciones prismáticas tuvo 100 % de acuerdo en expertos (M = 4.83) y Dificultad de implementación obtuvo alta viabilidad (M = 4.67). El ajuste en Claridad apunta a ejemplos y definiciones operativas."
+    },
+    {
+      "question": "¿Cuál es la principal limitación metodológica declarada en las conclusiones del estudio 4021?",
+      "options": [
+        "El IVC general no alcanzó el umbral mínimo de 0.80.",
+        "Solo se abordó la validez de contenido por jueces y aún falta comprobar empíricamente la validez de aplicación práctica en aulas reales con estudiantes.",
+        "No participaron doctores en educación en el panel Delphi."
+      ],
+      "correct_answer_index": 1,
+      "feedback_correct": "¡Impecable! El IVC general fue 0.91 (68/75) con 6 doctores expertos y 9 pares; el siguiente desafío es pasar a estudios cuasiexperimentales o mixtos en secundaria.",
+      "feedback_incorrect": "El panel sí incluyó 6 doctores expertos y alcanzó IVC = 0.91 (> 0.80). La limitación clave (pág. 14) es que se validó el contenido teóricamente, pero falta comprobar la validez práctica en aula real."
+    }
+  ]
+}

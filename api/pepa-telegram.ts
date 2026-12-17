@@ -111,6 +111,14 @@ const RPP_KNOWLEDGE = [
     keywords: 'Nueva Escuela Mexicana, NEM, innovación educativa, Freire, Rousseau, Dewey',
     doi: 'https://doi.org/10.21555/rpp.3549',
     summary: 'Analiza las raíces históricas y teóricas del Plan de Estudios 2022 en México, vinculándolo con tradiciones pedagógicas clásicas.'
+  },
+  { 
+    id: '4021', 
+    title: 'Validación Delphi de la metodología activa Aula Prisma-Viva para fortalecer la comprensión lectora crítica en educación secundaria', 
+    authors: 'Franco-Gallego, Agudelo-Velásquez, Sánchez-Masiá & Mañas-Navarrete',
+    keywords: 'lectura crítica, metodologías activas, Aula Prisma-Viva, prisma conceptual, estaciones prismáticas, método Delphi, validación de contenido, PISA Colombia, educación secundaria',
+    doi: 'https://doi.org/10.21555/rpp.4021',
+    summary: 'Valida mediante el método Delphi (6 expertos y 9 pares académicos) la metodología activa Aula Prisma-Viva en 5 fases y 5 estaciones prismáticas con el prisma conceptual, alcanzando un IVC general = 0.91 (68/75) en una sola ronda (N° 43, 2027).'
   }
 ];
 

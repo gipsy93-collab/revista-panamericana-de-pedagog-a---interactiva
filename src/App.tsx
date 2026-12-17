@@ -54,6 +54,7 @@ const Unified3570 = lazy(() => import('./components/3570/Unified3570'));
 const Unified3588 = lazy(() => import('./components/3588/Unified3588'));
 const Unified3604 = lazy(() => import('./components/3604/Unified3604'));
 const Unified3606 = lazy(() => import('./components/3606/Unified3606'));
+const Unified4021 = lazy(() => import('./components/4021/Unified4021'));
 
 // Semilleros
 const UnifiedAutores = lazy(() => import('./components/Semilleros/UnifiedAutores'));
@@ -199,7 +200,7 @@ export default function App() {
   const hardcodedArticleIds = [
     '3153','3198','3214','3290','3378','3411','3412',
     '3453','3454','3455','3467','3476','3497','3508',
-    '3543','3549','3557','3562','3570','3588','3604','3606'
+    '3543','3549','3557','3562','3570','3588','3604','3606','4021'
   ];
 
   return (
@@ -236,6 +237,7 @@ export default function App() {
               {activeSubPage === '3588' && <ErrorBoundary fallback={<ArticleError onBack={() => setActiveSubPage(null)} />}><Unified3588 onBack={() => setActiveSubPage(null)} /></ErrorBoundary>}
               {activeSubPage === '3604' && <ErrorBoundary fallback={<ArticleError onBack={() => setActiveSubPage(null)} />}><Unified3604 onBack={() => setActiveSubPage(null)} /></ErrorBoundary>}
               {activeSubPage === '3606' && <ErrorBoundary fallback={<ArticleError onBack={() => setActiveSubPage(null)} />}><Unified3606 onBack={() => setActiveSubPage(null)} /></ErrorBoundary>}
+              {activeSubPage === '4021' && <ErrorBoundary fallback={<ArticleError onBack={() => setActiveSubPage(null)} />}><Unified4021 onBack={() => setActiveSubPage(null)} /></ErrorBoundary>}
             </Suspense>
           </motion.div>
         )}

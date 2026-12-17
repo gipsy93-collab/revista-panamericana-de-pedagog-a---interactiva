@@ -306,8 +306,18 @@ Puedo conversar contigo usando mis conocimientos transmedia, o puedes elegir uno
     try {
       const articlesDir = path.join(process.cwd(), 'api', 'data', 'articles');
       if (fs.existsSync(articlesDir)) {
-        const files = fs.readdirSync(articlesDir).filter(f => f.endsWith('.json'));
-        // Tomar hasta 8 para no saturar el menú
+        const getRppId = (filename: string): number => {
+          const match = filename.match(/^(\d{4})_/);
+          return match ? parseInt(match[1], 10) : -1;
+        };
+        const files = fs
+          .readdirSync(articlesDir)
+          .filter(f => f.endsWith('.json'))
+          .sort((a, b) => {
+            const diff = getRppId(b) - getRppId(a);
+            return diff !== 0 ? diff : b.localeCompare(a);
+          });
+        // Tomar hasta 8 más recientes para no saturar el menú
         files.slice(0, 8).forEach(file => {
            const articleId = file.replace('.json', '');
            // Formatear el nombre un poco para que sea legible

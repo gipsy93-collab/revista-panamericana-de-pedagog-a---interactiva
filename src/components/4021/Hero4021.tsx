@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import {
   Sparkles,
@@ -8,6 +8,8 @@ import {
   Compass,
   BookOpenCheck,
   AlertTriangle,
+  Play,
+  Volume2,
 } from 'lucide-react';
 import {
   BrutalSticker,
@@ -19,6 +21,16 @@ import {
 import { ARTICLE_META } from './constants';
 
 export const Hero4021: React.FC = () => {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  const handlePlayClick = () => {
+    if (videoRef.current) {
+      videoRef.current.play();
+      setIsPlaying(true);
+    }
+  };
+
   return (
     <section className="relative bg-white px-4 sm:px-6 md:px-12 lg:px-20 pt-8 pb-16 md:pt-12 md:pb-24 overflow-hidden border-b-[12px] sm:border-b-[16px] border-black">
       {/* Resplandor prismático sutil (sin marcas de agua) */}
@@ -29,7 +41,7 @@ export const Hero4021: React.FC = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-start">
         {/* Columna Izquierda: Etiquetas, Título con FallingWords y Abstract */}
-        <div className="lg:col-span-7 flex flex-col gap-5 sm:gap-6 text-left">
+        <div className="lg:col-span-6 xl:col-span-7 flex flex-col gap-5 sm:gap-6 text-left">
           <div className="flex flex-wrap items-center gap-3">
             <BrutalSticker
               text="MÉTODO DELPHI // METODOLOGÍA ACTIVA"
@@ -102,73 +114,114 @@ export const Hero4021: React.FC = () => {
           </div>
         </div>
 
-        {/* Columna Derecha: Tarjeta 3D Interactiva del Consenso Prismático (sin duplicar ArticleFicha) */}
-        <div className="lg:col-span-5 flex flex-col items-center lg:items-end justify-start w-full lg:pt-2">
-          <Tilt3DCard className="w-full max-w-md lg:max-w-[460px]">
-            <div className="bg-zinc-950 text-white border-4 border-black p-6 sm:p-7 md:p-8 shadow-[12px_12px_0_0_#4f46e5] sm:shadow-[16px_16px_0_0_#4f46e5] rounded-3xl flex flex-col gap-5">
-              <div className="flex items-center justify-between border-b border-white/15 pb-3 gap-2">
-                <span className="font-mono text-[11px] uppercase font-black text-cyan-400">
-                  CONSENSO DELPHI // IVC GENERAL
-                </span>
-                <span className="font-mono text-[10px] uppercase font-bold bg-indigo-600 px-2.5 py-1 rounded-xl shrink-0">
-                  UMBRAL ≥ 0.80
+        {/* Columna Derecha: Cápsula Video Reseña (16:9 HD) + Indicadores Delphi en Tilt3DCard */}
+        <div className="lg:col-span-6 xl:col-span-5 flex flex-col items-center lg:items-end justify-start w-full lg:pt-2">
+          <Tilt3DCard intensity={6} className="w-full max-w-xl lg:max-w-[520px]">
+            <div className="bg-zinc-950 text-white border-4 border-black p-4 sm:p-6 shadow-[10px_10px_0_0_#4f46e5] sm:shadow-[14px_14px_0_0_#4f46e5] rounded-3xl flex flex-col gap-4 relative">
+              {/* Etiqueta flotante */}
+              <div className="absolute -top-3.5 right-4 bg-indigo-600 text-white px-3 py-1 font-mono text-[10px] sm:text-xs uppercase font-black border-2 border-black shadow-[3px_3px_0_0_#000] rounded-xl z-10">
+                VIDEO RESEÑA // TRANSMEDIA
+              </div>
+
+              {/* Cabecera del reproductor */}
+              <div className="flex items-center justify-between border-b border-white/15 pb-2.5 pt-1 gap-2">
+                <div className="flex items-center gap-2">
+                  <span className="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse shrink-0" />
+                  <span className="font-mono text-[10px] sm:text-[11px] uppercase font-black tracking-wider text-cyan-300">
+                    CÁPSULA AUDIOVISUAL 4021
+                  </span>
+                </div>
+                <span className="font-mono text-[10px] uppercase font-bold text-white bg-indigo-600/80 border border-white/25 px-2.5 py-0.5 rounded-lg shrink-0">
+                  2:59 MIN · HD 1080p
                 </span>
               </div>
 
-              {/* Indicadores numéricos con RapidCounter */}
-              <div className="grid grid-cols-2 gap-3 sm:gap-4">
-                <div className="bg-indigo-600 p-4 sm:p-5 border-2 border-black rounded-2xl text-white">
-                  <span className="block text-[10px] font-mono uppercase mb-1 opacity-85">
+              {/* Reproductor 16:9 responsivo sin recorte ni zoom */}
+              <div className="relative aspect-video w-full bg-black border-2 border-white/20 rounded-2xl overflow-hidden shadow-inner group">
+                <video
+                  ref={videoRef}
+                  src="/archivos/videos/aula_prisma_viva.mp4"
+                  controls
+                  playsInline
+                  preload="metadata"
+                  onPlay={() => setIsPlaying(true)}
+                  onPause={() => setIsPlaying(false)}
+                  onEnded={() => setIsPlaying(false)}
+                  className="w-full h-full object-contain bg-black"
+                />
+
+                {!isPlaying && (
+                  <button
+                    type="button"
+                    onClick={handlePlayClick}
+                    className="absolute inset-0 bg-black/50 backdrop-blur-[1.5px] flex flex-col items-center justify-center gap-3 text-white transition-all group-hover:bg-black/35 cursor-pointer"
+                    aria-label="Reproducir video reseña de Aula Prisma-Viva"
+                  >
+                    <motion.div
+                      whileHover={{ scale: 1.14, rotate: 4 }}
+                      whileTap={{ scale: 0.92 }}
+                      className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-indigo-600 border-4 border-white text-white flex items-center justify-center shadow-[6px_6px_0_0_#000]"
+                    >
+                      <Play className="w-7 h-7 sm:w-8 sm:h-8 fill-white translate-x-0.5" />
+                    </motion.div>
+                    <span className="bg-black/90 text-white border-2 border-cyan-400 px-3.5 py-1.5 font-display text-[11px] sm:text-xs uppercase tracking-widest font-black rounded-xl shadow-[4px_4px_0_0_#4f46e5]">
+                      ▶ VER VIDEO RESEÑA · AULA PRISMA-VIVA
+                    </span>
+                  </button>
+                )}
+              </div>
+
+              {/* Pie breve del video */}
+              <div className="flex items-start gap-2 text-left">
+                <Volume2 size={16} className="text-cyan-400 shrink-0 mt-0.5" />
+                <p className="font-sans text-xs text-white/80 leading-relaxed">
+                  Síntesis audiovisual de la metodología <strong className="text-white">Aula Prisma-Viva</strong>, las 5 estaciones prismáticas y los resultados de validación Delphi (IVC = 0.91).
+                </p>
+              </div>
+
+              {/* Indicadores numéricos compactos con RapidCounter */}
+              <div className="grid grid-cols-2 gap-3 pt-1">
+                <div className="bg-indigo-600 p-3.5 border-2 border-black rounded-2xl text-white">
+                  <span className="block text-[10px] font-mono uppercase opacity-85">
                     IVC Global (68/75)
                   </span>
-                  <div className="text-3xl sm:text-4xl font-display font-black">
+                  <div className="text-2xl sm:text-3xl font-display font-black leading-tight mt-0.5">
                     <RapidCounter target={0.91} decimals={2} />
                   </div>
-                  <p className="text-[10px] font-mono uppercase opacity-90 mt-1">
-                    Alta Validez
+                  <p className="text-[10px] font-mono uppercase opacity-90">
+                    Umbral ≥ 0.80
                   </p>
                 </div>
 
-                <div className="bg-white text-black p-4 sm:p-5 border-2 border-black rounded-2xl">
-                  <span className="block text-[10px] font-mono uppercase mb-1 opacity-60 font-bold">
+                <div className="bg-white text-black p-3.5 border-2 border-black rounded-2xl">
+                  <span className="block text-[10px] font-mono uppercase opacity-60 font-bold">
                     PISA 2022 (&lt; N2)
                   </span>
-                  <div className="text-3xl sm:text-4xl font-display font-black text-rose-600">
+                  <div className="text-2xl sm:text-3xl font-display font-black text-rose-600 leading-tight mt-0.5">
                     <RapidCounter target={51} suffix="%" />
                   </div>
-                  <p className="text-[10px] font-mono uppercase opacity-80 mt-1 font-bold">
+                  <p className="text-[10px] font-mono uppercase opacity-80 font-bold">
                     Brecha Lectora COL
                   </p>
                 </div>
               </div>
 
-              {/* Barra prismática de las 5 estaciones */}
-              <div className="bg-white/5 border border-white/15 p-4 rounded-2xl flex flex-col gap-2.5">
-                <span className="font-mono text-[10px] uppercase tracking-wider text-white/60 font-bold">
-                  5 ESTACIONES PRISMÁTICAS · ROTACIÓN 5 MIN
-                </span>
-                <div className="flex flex-wrap gap-1.5">
-                  {[
-                    { name: 'Ética', cls: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' },
-                    { name: 'Ideológica', cls: 'bg-rose-500/20 text-rose-300 border-rose-500/40' },
-                    { name: 'Estética', cls: 'bg-amber-500/20 text-amber-300 border-amber-500/40' },
-                    { name: 'Epistemológica', cls: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/40' },
-                    { name: 'Experiencial', cls: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40' },
-                  ].map((st) => (
-                    <span
-                      key={st.name}
-                      className={`text-[10px] font-mono uppercase font-bold px-2.5 py-1 rounded-xl border ${st.cls}`}
-                    >
-                      {st.name}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="bg-white/5 border-l-4 border-cyan-400 p-4 rounded-2xl">
-                <p className="font-serif italic text-sm text-indigo-100 leading-relaxed">
-                  "Transforma el aula en un laboratorio de reflexión y creación, donde convergen la lectura, el diálogo y la producción colectiva con sentido."
-                </p>
+              {/* 5 estaciones prismáticas */}
+              <div className="flex flex-wrap gap-1.5 pt-0.5">
+                {[
+                  { name: 'Ética', cls: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' },
+                  { name: 'Ideológica', cls: 'bg-rose-500/20 text-rose-300 border-rose-500/40' },
+                  { name: 'Estética', cls: 'bg-amber-500/20 text-amber-300 border-amber-500/40' },
+                  { name: 'Epistemológica', cls: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/40' },
+                  { name: 'Experiencial', cls: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40' },
+                ].map((st) => (
+                  <span
+                    key={st.name}
+                    className={`text-[10px] font-mono uppercase font-bold px-2.5 py-0.5 rounded-xl border ${st.cls}`}
+                  >
+                    {st.name}
+                  </span>
+                ))}
               </div>
             </div>
           </Tilt3DCard>
